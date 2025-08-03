@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+
+    height:100vh; /* ingloba toda a altura da tela do navegador que você esta acessando (viewport é responsavel por deixar o projeto responsivo, ou seja: manter um padrão em todas as telas, seja computador, célular ou ipad)*/
+   
+    background-color: black;  /* muda a cor do fundo da pagina */
+  
+    color: #F6F6F6;   /* muda a cor das letras */
+
+    box-sizing: border-box;  /* mantem a tag filha dentro da tag pai (vai manter todos os elementos dentro do body) */
+
+}
+
+.titulo-destaque01{
+    color: #22D4FD;
+}
+
+.apresentacao{
+    /* serve para distanciar os intens da margem do depositivo (computador, celular, etc...) */
+    margin: 10%;
+
+    display: flex; /* deixa os itens centralizados dentro de uma tag pai ou "contener" */
+    
+    align-items: center; /* centralisa os itens, um de acordo com o outro */
+
+    justify-content: space-between; /* serve para posicionar e alinhar os elementos dentro do contener */
+}
+
+.apresentacao__conteudo{
+    width: 615px;
+    display: flex;
+    flex-direction: column; /* organiza os elemntos que estão dentro do contener, em colunas ( organizado os elementos na vertical ) */
+    gap: 40px; /* diz o espaçamento entre os elemntos dentro do contener */
+
+}
+
+.apresentacao__conteudo__titulo{
+    font-size: 36; /* altera o tamanho da fonte */
+    /* font-family: muda o tipo da fonte */
+}
+
+.apresentacao__conteudo__texto{
+    font-size: 24px;
+}
+
+.apresentacao__links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.apresentacao__links__butao{
+    background-color: aqua;
+    width: 280px;
+    text-align: center; /* text-align-center: centraliza o texto */
+    border-radius: 16px;
+    border: 3px solid rgb(33, 33, 141);
+    padding: 25px 0px;
+    text-decoration: none;     /* tira a decoração que já vem no texto, por padrão: ex: o sublinhado quand criamos um link */
+    color: #000000;
+    margin: 20px 1px 1px 1px;
+}
+
+img{
+    width: 500px;
+    border: 1px solid rgb(110, 211, 255);
+    border-radius: 8px;
+}
