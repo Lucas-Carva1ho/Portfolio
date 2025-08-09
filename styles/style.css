@@ -41,25 +41,26 @@ body {
 }
 
 .apresentacao {
-    margin: 6% 10%;
+    margin: 7% 10%;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 82px; 
 }
 
 .apresentacao__conteudo {
-    width: 615px;
+    width: 50%;
     display: flex;
     flex-direction: column;
     gap: 40px;
 }
 
 .apresentacao__conteudo__titulo {
-    font-size: 30px;
+    font-size: 1.875rem;
 }
 
 .apresentacao__conteudo__texto {
-    font-size: 20px;
+    font-size: 1.25rem;
 }
 
 .apresentacao__links {
@@ -71,7 +72,7 @@ body {
 }
 
 .apresentacao__links__subtitulos {
-    font-size: 24px;
+    font-size: 1.5rem;
 }
 
 .apresentacao__links__butao {
@@ -79,7 +80,7 @@ body {
     justify-content: center;
     align-items: center;
     gap: 16px;
-    width: 350px;
+    width: 50%;
     text-align: center;
     border-radius: 8px;
     border: 0.5px solid var(--cor-terciaria);
@@ -94,7 +95,7 @@ body {
 }
 
 .apresentacao__foto {
-    width: 430px;
+    width: 37%;
     border: 1px solid var(--cor-terciaria);
     border-radius: 16px;
 }
@@ -105,4 +106,25 @@ body {
     color: var(--cor-primaria);
     background-color: var(--cor-terciaria);
     padding: 23.64px;
+}
+
+@media (max-width: 1200px) {
+
+    .cabecalho{
+        padding: 10%;
+    }
+
+    .cabecalho__menu{
+        justify-content: center;
+    }
+
+    .apresentacao{
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+
+    .apresentacao__conteudo{
+        /* está dizendo que a largura do elemento deve ser calculada automaticamente pelo navegador, com base no contexto onde o elemento está, seu conteúdo, seus elementos pais, margens, bordas etc. */
+        width: auto; 
+    }
 }
