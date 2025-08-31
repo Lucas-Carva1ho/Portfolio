@@ -41,7 +41,7 @@ body {
 }
 
 .apresentacao {
-    margin: 7% 10%;
+    margin: 5.5% 10%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -95,7 +95,7 @@ body {
 }
 
 .apresentacao__foto {
-    width: 37%;
+    width: 40%;
     border: 1px solid var(--cor-terciaria);
     border-radius: 16px;
 }
@@ -124,7 +124,6 @@ body {
     }
 
     .apresentacao__conteudo{
-        /* está dizendo que a largura do elemento deve ser calculada automaticamente pelo navegador, com base no contexto onde o elemento está, seu conteúdo, seus elementos pais, margens, bordas etc. */
-        width: auto; 
+        width: auto;
     }
 }
